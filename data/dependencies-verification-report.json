@@ -2,6 +2,10 @@
   "_comment": "Nixpkgs package verification report for LazyVim dependencies",
   "failed_verification": [
     {
+      "suggested": "nodePackages.prettier",
+      "tool": "prettier"
+    },
+    {
       "suggested": "python3Packages.cmakelang",
       "tool": "cmakelang"
     },
@@ -12,48 +16,65 @@
     {
       "suggested": "rubyPackages.erb_formatter",
       "tool": "erb-formatter"
+    },
+    {
+      "suggested": "nodePackages.markdownlint-cli2",
+      "tool": "markdownlint-cli2"
+    },
+    {
+      "suggested": "nodePackages.eslint",
+      "tool": "eslint"
     }
   ],
-  "generated": "2026-03-06 19:14:35",
+  "generated": "2026-12-04 02:37:42",
   "no_mapping": [
+    "npm",
+    "twigcs",
+    "twig-cs-fixer",
+    "composer",
     "pip",
+    "java-debug-adapter",
+    "java-test",
+    "biome",
+    "jsonls",
+    "gem",
+    "erb-lint",
+    "js-debug-adapter",
+    "oxlint",
+    "diagnostic",
+    "oxfmt",
     "fsautocomplete",
     "csharpier",
     "netcoredbg",
     "fantomas",
-    "inc_rename",
-    "expr",
-    "has",
+    "tsgo",
+    "vtsls",
     "elm-format",
-    "npm",
-    "pplatex",
-    "prisma",
-    "thriftls",
-    "twigcs",
-    "twig-cs-fixer",
-    "composer",
-    "js-debug-adapter",
-    "reuse_win",
-    "haskell-debug-adapter",
-    "biome",
-    "phpcs",
-    "php-cs-fixer",
     "jump1",
     "ignore_current_line",
-    "java-debug-adapter",
-    "java-test",
+    "has",
+    "tailwindcss",
     "zls",
-    "gem",
-    "erb-lint",
-    "jsonls",
-    "tailwindcss"
+    "phpcs",
+    "php-cs-fixer",
+    "pplatex",
+    "reuse_win",
+    "init_options",
+    "semanticTokens",
+    "prisma",
+    "thriftls",
+    "inc_rename",
+    "expr",
+    "hls",
+    "haskell-debug-adapter",
+    "hlint"
   ],
   "summary": {
-    "failed_verifications": 3,
-    "no_mapping_strategy": 31,
-    "success_rate": "68.1%",
-    "total_tools": 69,
-    "verified_mappings": 47
+    "failed_verifications": 6,
+    "no_mapping_strategy": 40,
+    "success_rate": "55.8%",
+    "total_tools": 77,
+    "verified_mappings": 43
   },
   "verified": [
     {
@@ -85,20 +106,60 @@
       "tool": "curl"
     },
     {
-      "nixpkg": "hadolint",
-      "tool": "hadolint"
+      "nixpkg": "nodejs",
+      "tool": "nodejs"
     },
     {
-      "nixpkg": "ansible-lint",
-      "tool": "ansible-lint"
+      "nixpkg": "gitui",
+      "tool": "gitui"
+    },
+    {
+      "nixpkg": "kubernetes-helm",
+      "tool": "helm"
+    },
+    {
+      "nixpkg": "php",
+      "tool": "php"
     },
     {
       "nixpkg": "python3",
       "tool": "python3"
     },
     {
-      "nixpkg": "shellcheck",
-      "tool": "shellcheck"
+      "nixpkg": "regols",
+      "tool": "regols"
+    },
+    {
+      "nixpkg": "go",
+      "tool": "go"
+    },
+    {
+      "nixpkg": "ruby",
+      "tool": "ruby"
+    },
+    {
+      "nixpkg": "hadolint",
+      "tool": "hadolint"
+    },
+    {
+      "nixpkg": "rust-analyzer",
+      "tool": "rust-analyzer"
+    },
+    {
+      "nixpkg": "vscode-extensions.vadimcn.vscode-lldb",
+      "tool": "codelldb"
+    },
+    {
+      "nixpkg": "bacon",
+      "tool": "bacon"
+    },
+    {
+      "nixpkg": "cargo",
+      "tool": "cargo"
+    },
+    {
+      "nixpkg": "rustc",
+      "tool": "rustc"
     },
     {
       "nixpkg": "dotnet-sdk",
@@ -109,6 +170,30 @@
       "tool": "ktlint"
     },
     {
+      "nixpkg": "markdown-toc",
+      "tool": "markdown-toc"
+    },
+    {
+      "nixpkg": "sqlfluff",
+      "tool": "sqlfluff"
+    },
+    {
+      "nixpkg": "python3Packages.black",
+      "tool": "black"
+    },
+    {
+      "nixpkg": "delta",
+      "tool": "delta"
+    },
+    {
+      "nixpkg": "tinymist",
+      "tool": "tinymist"
+    },
+    {
+      "nixpkg": "taplo",
+      "tool": "taplo"
+    },
+    {
       "nixpkg": "terraform",
       "tool": "terraform"
     },
@@ -117,36 +202,16 @@
       "tool": "tflint"
     },
     {
-      "nixpkg": "gitui",
-      "tool": "gitui"
-    },
-    {
-      "nixpkg": "nodejs",
-      "tool": "nodejs"
-    },
-    {
-      "nixpkg": "nodePackages.markdownlint-cli2",
-      "tool": "markdownlint-cli2"
-    },
-    {
-      "nixpkg": "markdown-toc",
-      "tool": "markdown-toc"
-    },
-    {
-      "nixpkg": "python3Packages.ruff",
-      "tool": "ruff"
-    },
-    {
-      "nixpkg": "taplo",
-      "tool": "taplo"
-    },
-    {
-      "nixpkg": "php",
-      "tool": "php"
+      "nixpkg": "ansible-lint",
+      "tool": "ansible-lint"
     },
     {
       "nixpkg": "gleam",
       "tool": "gleam"
+    },
+    {
+      "nixpkg": "shellcheck",
+      "tool": "shellcheck"
     },
     {
       "nixpkg": "gopls",
@@ -154,15 +219,11 @@
     },
     {
       "nixpkg": "go",
-      "tool": "go"
+      "tool": "goimports"
     },
     {
       "nixpkg": "gofumpt",
       "tool": "gofumpt"
-    },
-    {
-      "nixpkg": "go",
-      "tool": "goimports"
     },
     {
       "nixpkg": "gomodifytags",
@@ -181,68 +242,12 @@
       "tool": "delve"
     },
     {
-      "nixpkg": "tinymist",
-      "tool": "tinymist"
-    },
-    {
       "nixpkg": "clang-tools",
       "tool": "clangd"
     },
     {
-      "nixpkg": "vscode-extensions.vadimcn.vscode-lldb",
-      "tool": "codelldb"
-    },
-    {
-      "nixpkg": "haskell-language-server",
-      "tool": "haskell-language-server"
-    },
-    {
-      "nixpkg": "regols",
-      "tool": "regols"
-    },
-    {
-      "nixpkg": "kubernetes-helm",
-      "tool": "helm"
-    },
-    {
-      "nixpkg": "python3Packages.black",
-      "tool": "black"
-    },
-    {
-      "nixpkg": "delta",
-      "tool": "delta"
-    },
-    {
-      "nixpkg": "nodePackages.prettier",
-      "tool": "prettier"
-    },
-    {
-      "nixpkg": "rust-analyzer",
-      "tool": "rust-analyzer"
-    },
-    {
-      "nixpkg": "bacon",
-      "tool": "bacon"
-    },
-    {
-      "nixpkg": "cargo",
-      "tool": "cargo"
-    },
-    {
-      "nixpkg": "rustc",
-      "tool": "rustc"
-    },
-    {
-      "nixpkg": "ruby",
-      "tool": "ruby"
-    },
-    {
-      "nixpkg": "sqlfluff",
-      "tool": "sqlfluff"
-    },
-    {
-      "nixpkg": "nodePackages.eslint",
-      "tool": "eslint"
+      "nixpkg": "python3Packages.ruff",
+      "tool": "ruff"
     }
   ]
 }
